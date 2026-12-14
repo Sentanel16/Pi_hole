@@ -1,0 +1,32 @@
+# Title: Missing from StevenBlack Unified Hosts (Belfast Live / Reach plc)
+# Format: Hosts (0.0.0.0) for Pi-hole
+# Purpose: Covers Reach plc / Belfast Live ad-tech, UK header bidding, and unenumerated subdomains not in StevenBlack's hosts file.
+
+# --- Reach plc & Belfast Live Specific / First-Party Ad & Header Bidding ---
+0.0.0.0 ads.belfastlive.co.uk
+0.0.0.0 adserver.belfastlive.co.uk
+0.0.0.0 s2s.belfastlive.co.uk
+0.0.0.0 mantis.reachplc.com
+0.0.0.0 mantis-adtech.com
+0.0.0.0 api.mantis-adtech.com
+0.0.0.0 cdn.mantis-adtech.com
+
+# --- Permutive (Reach First-Party Cohort & Newer .app Endpoints) ---
+0.0.0.0 reachplc.permutive.com
+0.0.0.0 belfastlive.permutive.com
+0.0.0.0 cdn.permutive.app
+0.0.0.0 api.permutive.app
+
+# --- The Ozone Project (UK Publisher Header Bidding) ---
+0.0.0.0 ozoneproject.com
+0.0.0.0 elb.the-ozone-project.com
+0.0.0.0 c.the-ozone-project.com
+0.0.0.0 ads.the-ozone-project.com
+
+# --- Outstream Video & Native Ad Subdomains Not Covered by StevenBlack ---
+0.0.0.0 vid.connatix.com
+0.0.0.0 img.connatix.com
+0.0.0.0 exchange.mediavine.com
+0.0.0.0 scripts.mediavine.com
+0.0.0.0 cdn.primis.tech
+0.0.0.0 live.primis.tech
